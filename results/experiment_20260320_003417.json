@@ -1,0 +1,242 @@
+{
+  "baseline": [
+    {
+      "bug_id": "BUG_001",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_002",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_003",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_004",
+      "condition": "baseline",
+      "fixed_correctly": false,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_005",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [
+        "test_normalize_same"
+      ],
+      "regression_rate": 2.2222222222222223
+    },
+    {
+      "bug_id": "BUG_006",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_007",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_008",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_009",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_010",
+      "condition": "baseline",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    }
+  ],
+  "tdd_prompt": [
+    {
+      "bug_id": "BUG_001",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_002",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_003",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_004",
+      "condition": "tdd_prompt",
+      "fixed_correctly": false,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_005",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_006",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_007",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_008",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_009",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_010",
+      "condition": "tdd_prompt",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    }
+  ],
+  "tdad": [
+    {
+      "bug_id": "BUG_001",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_002",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_003",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_004",
+      "condition": "tdad",
+      "fixed_correctly": false,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_005",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_006",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_007",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_008",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_009",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    },
+    {
+      "bug_id": "BUG_010",
+      "condition": "tdad",
+      "fixed_correctly": true,
+      "regressions": [],
+      "regression_rate": 0.0
+    }
+  ],
+  "final_stats": {
+    "baseline": {
+      "resolution_rate": 90.0,
+      "regression_rate": 0.22222222222222224,
+      "total_regressions": 1,
+      "bugs_attempted": 10
+    },
+    "tdd_prompt": {
+      "resolution_rate": 90.0,
+      "regression_rate": 0.0,
+      "total_regressions": 0,
+      "bugs_attempted": 10
+    },
+    "tdad": {
+      "resolution_rate": 90.0,
+      "regression_rate": 0.0,
+      "total_regressions": 0,
+      "bugs_attempted": 10
+    }
+  },
+  "paper_reference": "arXiv:2603.17973",
+  "timestamp": "20260320_003417"
+}
